@@ -2,7 +2,7 @@
 
 Goal: A six-legged walking robot with a terrain-adaptive gait that adjusts to uneven ground.
 
-Minimum "done": The hexapod walks reliably on flat ground and adapts its gait to at least one type of rough terrain, shown on video.
+Minimum "done": The hexapod walks reliably on flat ground and adapts its gait to at least one type of rough terrain, shown on a video.
 
 Stretch goal: A self-righting mechanism that lets it recover after being flipped over, with a documented test.
 
